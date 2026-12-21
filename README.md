@@ -30,3 +30,8 @@ AuraBrew is a modern, full-stack omnichannel platform designed to digitize coffe
 - *Backend:* Node.js, Express.js
 - *Database & ORM:* PostgreSQL, Prisma ORM
 - *Hosting:* Vercel, Render / Supabase
+
+## Documentation
+- [AuraBrew Proposal](./01_Project_Proposal.docx)
+- [AuraBrew SRS](./02_SRS_Document.docx)
+- [Database Schema](./03_Database_Design.docx)
